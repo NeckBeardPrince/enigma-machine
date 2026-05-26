@@ -2,7 +2,7 @@
 
 An interactive, historically accurate Enigma I cipher machine simulator that runs entirely in the browser. Built with React, no build tools required.
 
-**[Live Demo](https://adam-stracener.github.io/enigma-machine/)** (update this URL after enabling GitHub Pages)
+**[Live Demo](https://neckbeardprince.github.io/enigma-machine/)** (update this URL after enabling GitHub Pages)
 
 ## How to Use
 
@@ -26,12 +26,12 @@ Enigma is **reciprocal**: encryption and decryption use the same process.
 
 ### Controls
 
-| Control | Action |
-|---------|--------|
-| Rotor arrows | Change starting position (A-Z) |
-| Rotor dropdown | Swap between Rotors I-V |
-| Plugboard letters | Click two letters to pair/unpair them |
-| RESET button | Clear all output and restore default settings |
+| Control           | Action                                        |
+| ----------------- | --------------------------------------------- |
+| Rotor arrows      | Change starting position (A-Z)                |
+| Rotor dropdown    | Swap between Rotors I-V                       |
+| Plugboard letters | Click two letters to pair/unpair them         |
+| RESET button      | Clear all output and restore default settings |
 
 ## How It Works
 
@@ -63,14 +63,14 @@ This means the substitution alphabet changes with every single letter typed.
 
 This simulator uses the actual Enigma I specifications:
 
-| Component | Wiring |
-|-----------|--------|
-| Rotor I | EKMFLGDQVZNTOWYHXUSPAIBRCJ (notch at Q) |
-| Rotor II | AJDKSIRUXBLHWTMCQGZNPYFVOE (notch at E) |
-| Rotor III | BDFHJLCPRTXVZNYEIWGAKMUSQO (notch at V) |
-| Rotor IV | ESOVPZJAYQUIRHXLNFTGKDCMWB (notch at J) |
-| Rotor V | VZBRGITYUPSDNHLXAWMJQOFECK (notch at Z) |
-| Reflector B | YRUHQSLDPXNGOKMIEBFZCWVJAT |
+| Component   | Wiring                                  |
+| ----------- | --------------------------------------- |
+| Rotor I     | EKMFLGDQVZNTOWYHXUSPAIBRCJ (notch at Q) |
+| Rotor II    | AJDKSIRUXBLHWTMCQGZNPYFVOE (notch at E) |
+| Rotor III   | BDFHJLCPRTXVZNYEIWGAKMUSQO (notch at V) |
+| Rotor IV    | ESOVPZJAYQUIRHXLNFTGKDCMWB (notch at J) |
+| Rotor V     | VZBRGITYUPSDNHLXAWMJQOFECK (notch at Z) |
+| Reflector B | YRUHQSLDPXNGOKMIEBFZCWVJAT              |
 
 The keyboard uses the German QWERTZ layout, matching the original hardware.
 
